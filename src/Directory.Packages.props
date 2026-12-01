@@ -39,7 +39,7 @@
     <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="1.21.0" />
 
     <!-- API Documentation -->
-    <PackageVersion Include="Scalar.AspNetCore" Version="3.2.0" />
+    <PackageVersion Include="Scalar.AspNetCore" Version="3.4.1" />
 
     <!-- Other -->
     <PackageVersion Include="Blazored.LocalStorage" Version="4.5.0" />
